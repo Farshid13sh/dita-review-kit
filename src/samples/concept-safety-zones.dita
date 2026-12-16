@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="safety-zones">
+  <title>Safety zones</title>
+  <shortdesc>Safety zones control how fast the RX-200 arm can move when people are nearby.</shortdesc>
+  <conbody>
+    <p>Each work cell has up to three zones. The arm reads its zone from the floor scanner many times per second and changes speed on its own.</p>
+    <section id="zone-types">
+      <title>Zone types</title>
+      <dl>
+        <dlentry><dt>Green</dt><dd>Nobody is inside the cell. The arm runs at full speed.</dd></dlentry>
+        <dlentry><dt>Amber</dt><dd>A person is at the edge of the cell. The arm slows to 25% speed.</dd></dlentry>
+        <dlentry><dt>Red</dt><dd>A person is inside the reach of the arm. The arm stops and holds its position.</dd></dlentry>
+      </dl>
+    </section>
+    <section id="design-tips">
+      <title>Designing zones</title>
+      <p>Draw zones from the outside in, and leave at least 500 mm between the amber and red borders.</p>
+      <ul>
+        <li>Keep walkways outside the amber zone where you can.</li>
+        <li>Mark zones on the floor with paint or tape, not only in software.</li>
+        <li>Test every zone with a person walking in from each side.</li>
+      </ul>
+      <note type="tip">Use the <uicontrol>Zone preview</uicontrol> view to see zones overlaid on the camera feed.</note>
+    </section>
+  </conbody>
+</concept>

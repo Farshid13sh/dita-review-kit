@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="status-endpoint">
+  <title>GET /v2/arms/{id}/status</title>
+  <shortdesc>Returns the live status of one robot arm as JSON.</shortdesc>
+  <refbody>
+    <section id="params">
+      <title>Parameters</title>
+      <simpletable>
+        <sthead><stentry>Name</stentry><stentry>Type</stentry><stentry>Description</stentry></sthead>
+        <strow><stentry><codeph>id</codeph></stentry><stentry>string</stentry><stentry>Serial number of the arm, for example <codeph>RX200-0042</codeph>.</stentry></strow>
+        <strow><stentry><codeph>fields</codeph></stentry><stentry>string</stentry><stentry>Optional. Comma-separated list of fields to return.</stentry></strow>
+      </simpletable>
+    </section>
+    <example id="sample">
+      <title>Example response</title>
+      <codeblock outputclass="language-json">{
+  "id": "RX200-0042",
+  "mode": "run",
+  "zone": "green",
+  "gripper": { "calibratedAt": "2026-11-30T09:12:00Z" }
+}</codeblock>
+      <p>Requests need a bearer token. See <xref href="https://example.com/docs/auth" scope="external" format="html">Authentication</xref>.</p>
+    </example>
+  </refbody>
+</reference>

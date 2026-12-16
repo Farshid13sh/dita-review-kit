@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="calibrate-gripper">
+  <title>Calibrating the gripper on the RX-200 robot arm</title>
+  <shortdesc>Calibrate the gripper after you replace its fingers or when it stops closing evenly.</shortdesc>
+  <taskbody>
+    <prereq>
+      <p>You need the calibration block (part CB-12) and admin access to the RX Control app.</p>
+    </prereq>
+    <context>
+      <p>Calibration teaches the controller the fully open and fully closed positions of the gripper. It takes about five minutes.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Put the arm in <uicontrol>Maintenance</uicontrol> mode.</cmd>
+        <info><note type="warning">Never calibrate while the arm is in <uicontrol>Run</uicontrol> mode. The arm can move without warning.</note></info>
+      </step>
+      <step>
+        <cmd>Place the calibration block between the gripper fingers.</cmd>
+      </step>
+      <step>
+        <cmd>In RX Control, select <menucascade><uicontrol>Tools</uicontrol><uicontrol>Gripper</uicontrol><uicontrol>Calibrate</uicontrol></menucascade>.</cmd>
+        <stepresult>The gripper closes on the block, opens fully, and shows the measured width.</stepresult>
+      </step>
+      <step>
+        <cmd>Check that the measured width is 40 mm, plus or minus 0.5 mm.</cmd>
+        <info><p>If the width is outside this range, clean the fingers and repeat step 3.</p></info>
+      </step>
+      <step>
+        <cmd>Save the calibration and return the arm to <uicontrol>Run</uicontrol> mode.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>The gripper now closes evenly. The calibration date is shown on the arm's status page.</p>
+    </result>
+  </taskbody>
+</task>
